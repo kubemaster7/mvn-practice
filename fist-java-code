@@ -1,0 +1,6 @@
+mvn-practice/
+ ├── pom.xml
+ └── src
+      └── main
+           └── java
+                └── Hello.java
